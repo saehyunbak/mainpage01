@@ -1,0 +1,249 @@
+@charset "euc-kr";
+/* css Document */
+
+
+/* font::³ª´®°íµñ ================================================================== */
+@font-face{
+	font-family:"NanumGothic";
+	src:url('/css/fonts/NanumGothic.eot');
+	src:url('/css/fonts/NanumGothic.eot?#iefix') format('embedded-opentype'),
+		url('/css/fonts/NanumGothic.woff2') format('woff2'),
+		url('/css/fonts/NanumGothic.woff') format('woff'),
+		url('/css/fonts/NanumGothic.ttf') format('ttf'),
+		url('/css/fonts/NanumGothic.ttf') format('truetype');
+	src:local(¡Ø), url('/css/fonts/NanumGothic.woff') format('woff');
+	font-style:normal;
+	font-weight:400;
+}
+@font-face{
+	font-family:"NanumGothic";
+	src:url('/css/fonts/NanumGothicBold.eot');
+	src:url('/css/fonts/NanumGothicBold.eot?#iefix') format('embedded-opentype'),
+		url('/css/fonts/NanumGothicBold.woff2') format('woff2'),
+		url('/css/fonts/NanumGothicBold.woff') format('woff'),
+		url('/css/fonts/NanumGothicBold.ttf') format('ttf'),
+		url('/css/fonts/NanumGothicBold.ttf') format('truetype');
+	src:local(¡Ø), url('/css/fonts/NanumGothicBold.woff') format('woff');
+	font-style:normal;
+	font-weight:600;
+}
+@font-face{
+	font-family:"NanumGothic";
+	src:url('/css/fonts/NanumGothicExtraBold.eot');
+	src:url('/css/fonts/NanumGothicExtraBold.eot?#iefix') format('embedded-opentype'),
+		url('/css/fonts/NanumGothicExtraBold.woff2') format('woff2'),
+		url('/css/fonts/NanumGothicExtraBold.woff') format('woff'),
+		url('/css/fonts/NanumGothicExtraBold.ttf') format('ttf'),
+		url('/css/fonts/NanumGothicExtraBold.ttf') format('truetype');
+	src:local(¡Ø), url('/css/fonts/NanumGothicExtraBold.woff') format('woff');
+	font-style:normal;
+	font-weight:800;
+}
+
+
+
+/* font::³ª´®½ºÄù¾î ================================================================== */
+@font-face{
+	font-family:"NanumSquare";
+	src:url('/css/fonts2/NanumSquareL.eot');
+	src:url('/css/fonts2/NanumSquareL.eot?#iefix') format('embedded-opentype'), 
+		url('/css/fonts2/NanumSquareL.woff2') format('woff2'), 
+		url('/css/fonts2/NanumSquareL.woff') format('woff'), 
+		url('/css/fonts2/NanumSquareL.ttf') format('ttf'),
+		url('/css/fonts2/NanumSquareL.ttf') format('truetype');
+	src:local(¡Ø), url('/css/fonts2/NanumSquareL.woff') format('woff');
+	font-style:normal;
+	font-weight:300;
+}
+@font-face{
+	font-family:"NanumSquare";
+	src:url('/css/fonts2/NanumSquareR.eot');
+	src:url('/css/fonts2/NanumSquareR.eot?#iefix') format('embedded-opentype'), 
+		url('/css/fonts2/NanumSquareR.woff2') format('woff2'), 
+		url('/css/fonts2/NanumSquareR.woff') format('woff'), 
+		url('/css/fonts2/NanumSquareR.ttf') format('ttf'),
+		url('/css/fonts2/NanumSquareR.ttf') format('truetype');
+	src:local(¡Ø), url('/css/fonts2/NanumSquareR.woff') format('woff');
+	font-style:normal;
+	font-weight:400;
+}
+@font-face{
+	font-family:"NanumSquare";
+	src:url('/css/fonts2/NanumSquareB.eot');
+	src:url('/css/fonts2/NanumSquareB.eot?#iefix') format('embedded-opentype'), 
+		url('/css/fonts2/NanumSquareB.woff2') format('woff2'), 
+		url('/css/fonts2/NanumSquareB.woff') format('woff'), 
+		url('/css/fonts2/NanumSquareB.ttf') format('ttf'),
+		url('/css/fonts2/NanumSquareB.ttf') format('truetype');
+	src:local(¡Ø), url('/css/fonts2/NanumSquareB.woff') format('woff');
+	font-style:normal;
+	font-weight:600;
+}
+@font-face{
+	font-family:"NanumSquare";
+	src:url('/css/fonts2/NanumSquareEB.eot');
+	src:url('/css/fonts2/NanumSquareEB.eot?#iefix') format('embedded-opentype'), 
+		url('/css/fonts2/NanumSquareEB.woff2') format('woff2'), 
+		url('/css/fonts2/NanumSquareEB.woff') format('woff'), 
+		url('/css/fonts2/NanumSquareEB.ttf') format('ttf'),
+		url('/css/fonts2/NanumSquareEB.ttf') format('truetype');
+	src:local(¡Ø), url('/css/fonts2/NanumSquareEB.woff') format('woff');
+	font-style:normal;
+	font-weight:800;
+}
+
+
+
+
+
+
+
+/* reset ================================================================== */
+*{margin:0; padding:0;}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video{
+	margin:0; 
+	padding:0;
+	border:0;
+	font-size:100%;
+	font:inherit;
+	vertical-align:baseline;
+}
+
+
+
+html{width:100%; height:100%;}
+body{
+	width:100%;
+	height:100%;
+	background-color:#fff;
+	font-family:"NanumGothic", "malgun Gothic", "dotum", sans-serif;
+	-webkit-text-size-adjust:100%;
+}
+
+th, td, input, select, textarea, button{
+	font-size:12px;
+	font-family:"NanumGothic", "malgun Gothic", "dotum", sans-serif;
+}
+
+div{box-sizing:border-box; color:#454545; font-size:13px;}
+ol, ul, li{list-style:none;}
+img{margin:0; padding:0; border:0;}
+
+a{color:#454545; text-decoration:none;}
+a:visited, a:active, a:focus{color:#454545; text-decoration:none;}
+
+
+table{border-collapse:collapse; border-spacing:0; font-size:12px; font-family:"NanumGothic", "malgun Gothic", "dotum", sans-serif;}
+table tr th{color:#333; font-weight:600;}
+table tr td{color:#454545;}
+caption, legend{width:0; height:0; text-indent:9999px; font-size:0; line-height:0; overflow:hidden; visibility:hidden;}
+
+
+article, aside, details, figcaption, figure,
+ footer, header, hgroup, menu, nav, section{display:block;}
+
+blockquote, q{quotes:none;}
+blockquote:before, blockquote:after,q:before, q:after{content:''; content:none;}
+
+
+select{-webkit-appearance:none; -moz-appearance:none; appearance:none; border-radius:0;} /*³×ÀÌÆ¼ºê ¿ÜÇü¼û±è*/
+select::-ms-expand{display:none;}
+select{
+	outline:none;
+	height:28px;
+	padding:0 5px;
+	box-sizing:border-box;
+	border:1px solid #ccc;
+	color:#333;
+	background:url(../img/common/select_bg.png) 85% 50% no-repeat;
+}
+
+textarea{
+	display:block;
+	width:100%;
+	height:auto;
+	padding:12px;
+	line-height:18px;
+	resize:none;
+	outline:none;
+	box-sizing:border-box;
+	border:1px solid #ccc;
+	background-color:rgba(255,255,255,0);
+	cursor:pointer;
+	color:#333;
+	font-size:13px;
+	font-family:"dotum", sans-serif;
+}
+
+
+button{
+	border:none;
+	outline:none;
+	background-color:transparent;
+	cursor:pointer;
+}
+
+
+input[type="file"]{
+	-webkit-appearance:none;
+	-moz-appearance:none;
+	appearance:none;
+	outline:none;
+	position:relative;
+	display:block;
+	width:100%;
+	height:28px;
+	padding:0 12px;
+	box-sizing:border-box;
+	border:1px solid #ccc;
+	background:#fff;
+	color:#333 !important;
+	text-align:left;
+	letter-spacing:0;
+	font-size:12px;
+	vertical-align:middle;
+}
+
+
+
+input[type="text"],
+input[type="password"],
+input[type="search"]{
+	-webkit-appearance:none;
+	-moz-appearance:none;
+	appearance:none;
+	outline:none;
+	display:inline-block;
+	width:100%;
+	height:28px;
+	line-height:28px;
+	padding:0 5px;
+	box-sizing:border-box;
+	border:1px solid #ccc;
+	background:#fff;
+	text-align:left;
+	letter-spacing:0;
+	color:#333 !important;
+	font-size:12px;
+	vertical-align:middle;
+}
+
+
+input[type="submit"], 
+input[type="button"]{
+	border:none;
+	cursor:pointer;
+}

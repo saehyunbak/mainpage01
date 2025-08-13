@@ -1,0 +1,316 @@
+  <!DOCTYPE html>
+	<html>
+		<head>
+			<meta charset="euc-kr">
+			<title>문자달인 메인</title>
+			<link rel="stylesheet" href="css/reset.css" type="text/css">
+			<link rel="stylesheet" href="css/layout.css" type="text/css">
+			<link rel="stylesheet" href="css/layout_s2.css" type="text/css">
+			<link rel="stylesheet" href="css/main.css" type="text/css">
+			<link rel="stylesheet" href="css/aos.css" type="text/css">
+			<script src="js/aos.js"></script>
+		</head>
+
+		<body>
+			<div class="mainSection-sh">
+				<div class="headerSection">
+					<div class="mainMenu">
+						<div class="logo">
+							<a href="javascript:menu_link('main');">
+								<h1>누구나최저가 문자달인</h1>
+								<img src="img/logo/logo_mdalin.png" width="165" height="39" alt="문자달인">
+							</a>
+						</div>
+						<ul class="gnb">
+							<li>
+								<a href="javascript:menu_link('msg');"><h2>문자전송</h2></a>
+								<div class="lnb">
+									<div>
+									<a href="javascript:menu_link('msg');">문자전송</a>
+									<a href="javascript:menu_link('excel');">엑셀파일전송</a>
+									</div>
+								</div>
+							</li>
+							<li>
+								<a href="javascript:menu_link('msg_ad');"><h2>광고전송</h2></a>
+								<div class="lnb">
+									<div>
+										<a href="javascript:menu_link('msg_ad');">광고문자전송</a>
+										<a href="javascript:menu_link('help_ad');">광고문자이용안내</a>
+									</div>
+								</div>
+							</li>
+							<li>
+								<a href="javascript:menu_link('msg_vote');"><h2>선거전송</h2></a>
+								<div class="lnb">
+									<div>
+										<a href="javascript:menu_link('msg_vote');">선거문자 (동보)</a>
+										<a href="javascript:menu_link('msg_vote_20');">선거 20건 (수동)</a>
+										<a href="javascript:menu_link('help_vote');">선거문자이용안내</a>
+									</div>
+								</div>
+							</li>
+							<li>
+								<a href="javascript:menu_link('fax');"><h2>팩스전송</h2></a>
+								<div class="lnb">
+									<div>
+										<a href="javascript:menu_link('fax');">팩스전송</a>
+										<a href="javascript:menu_link('fax_log');">팩스전송내역</a>
+										<a href="javascript:menu_link('fax_reserve');">팩스예약내역</a>
+									</div>
+								</div>
+							</li>
+							<li>
+								<a href="javascript:menu_link('sms_log');"><h2>전송관리</h2></a>
+								<div class="lnb">
+									<div>
+										<a href="javascript:menu_link('sms_log');">전송내역</a>
+										<a href="javascript:menu_link('sms_reserve');">예약내역</a>
+									</div>
+								</div>
+							</li>
+							<li>
+								<a href="javascript:menu_link('address');"><h2>주소록</h2></a>
+								<div class="lnb">
+									<div>
+										<a href="javascript:menu_link('address');">주소록관리</a>
+										<a href="javascript:menu_link('address_group');">그룹관리</a>
+										<a href="javascript:menu_link('address_add');">주소록추가</a>
+										<a href="javascript:menu_link('address_outdata');">대량입력</a>
+										<a href="javascript:menu_link('address_refuse');">수신거부관리</a>
+										<a href="javascript:menu_link('address_memory');">기념일관리</a>
+									</div>
+								</div>
+							</li>
+							<li>
+								<a href="javascript:menu_link('pay');"><h2>충전하기</h2></a>
+								<div class="lnb">
+									<div>
+										<a href="javascript:menu_link('pay');">충전하기</a>
+										<a href="javascript:menu_link('pay_tax');">영수증/계산서요청</a>
+										<a href="javascript:menu_link('my_pay');">내결제내역</a>
+									</div>
+								</div>
+							</li>
+							<li>
+								<a href="javascript:menu_link('my');"><h2>내정보</h2></a>
+								<div class="lnb">
+									<div>
+										<a href="javascript:menu_link('my');">내정보관리</a>
+										<a href="javascript:menu_link('my_pass');">비밀전호변경</a>
+										<a href="javascript:menu_link('my_qna');">1:1문의</a>
+										<a href="javascript:menu_link('my_alarm');">알림메시지</a>
+										<a href="javascript:menu_link('my_callback_page');">발신번호관리</a>
+										<a href="javascript:menu_link('my_out');">회원탈퇴</a>
+									</div>
+								</div>
+							</li>
+						</ul>
+					</div>
+					<div class="mainLogin">
+						<form>
+<!-- 로그인 전 -->
+							<div class="mainLoginBox mainLogin-before">
+								<div class="mainLogin-form">
+									<input type="text" maxlength="16" placeholder="아이디 입력">
+									<input type="password" maxlength="16" placeholder="비밀번호 입력" autocomplete="off">
+									<button type="submit" class="btn-d40">로그인</button>
+									<span>
+										<input type="checkbox" id="id_save">
+										<label for="id_save">
+											<b>checkbox</b>
+											아이디저장
+										</label>
+									</span>
+									<a href="javascript:menu_link('idfind');"><b>아이디&#47;비밀번호찾기</b></a>
+								</div>
+								<a class="main-join" href="javascript:menu_link('join');">
+									<img src="img/main/main_join.png" width="160" height="49" alt="회원가입">
+								</a>
+							</div>
+
+<!-- 로그인 후 
+							<div class="mainLoginBox mainLogin-after">
+								<p class="user-info">
+									개인 <b>문자달인테스트이미지</b>님
+									<button type="button" class="btn-d40">로그아웃</button>
+								</p>
+								<ul class="user-msg-sp">
+									<li>단문:<b>9,999,999</b>건</li>
+									<li>장문:<b>9,999,999</b>건</li>
+									<li>사진:<b>9,999,999</b>건</li>
+									<li>팩스:<b>9,999,999</b>건</li>
+								</ul>
+								<div class="user-msg-sp-att">
+								* 현재 보여지는 잔여건수는 단문, 장문, 이미지, 팩스를 전송 할 수 있는 최대 건수입니다.<br>
+								* 각각의 건(장)수가 충전되어 있는 것이 아니며 단문 건수를 장문, 이미지, 팩스로 환산해 놓은 건수입니다.
+								</div>
+							</div>
+-->
+						</form>
+					</div>
+				</div>
+				<div class="visual">
+					<div>
+<!-- 로그인 전-->
+						<div class="visual-img">
+							<a href="javascript:menu_link('join');">
+								<img src="img/main/main_loginB_tag.gif" width="150" height="150" alt="회원가입시 5건 무료제공">
+							</a>
+							<img src="img/main/main_login_img.gif" width="342" height="350" alt="-">
+						</div>
+
+<!-- 로그인 후
+						<div class="visual-img">
+							<a href="javascript:menu_link('pay');">
+								<img src="img/main/main_loginA_tag.gif" width="150" height="150" alt="최저가로 문자충전 바로가기">
+							</a>
+							<img src="img/main/main_login_img.gif" width="342" height="350" alt="-">
+						</div>
+-->
+						<div class="visual-text" data-aos="fade-left">
+							<img src="img/main/main_visual_tit.png" width="319" height="132" alt="누구나 최저가로! 문자달인">
+							<ul>
+								<li>
+									<a href="javascript:site_add();"><img src="img/main/main_bookmark.png" width="20" height="20" alt="-">즐겨찾기</a>
+								</li>
+								<li>
+									<a href="javascript:menu_link('desk_sitemap');"><img src="img/main/main_desk.png" width="20" height="20" alt="-">사이트맵</a>
+								</li>
+								<li>
+									<a href="javascript:menu_link('pay');"><img src="img/main/main_pay.png" width="20" height="20" alt="-">요금충전</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+				<div class="mainSection1" data-aos="fade-up" data-aos-duration="1300">
+					<a href="javascript:menu_link('my_callback_help');">
+						<img src="img/main/main_callback.png" width="96" height="53" alt="-">
+						<strong>발신번호등록</strong>
+						<span><img src="img/main/mainSection1_arr.png" width="90" height="12" alt="-"></span>
+						<b>사전등록된 발신번호로<br>손쉬운 문자 발송</b>
+					</a>
+					<a href="javascript:qna_getAddr();" class="mainSection1-address">
+						<img src="img/main/main_address.png" width="97" height="53" alt="-">
+						<strong>주소록 대행</strong>
+						<span><img src="img/main/mainSection1_arr.png" width="90" height="12" alt="-"></span>
+						<b>주소록 등록이 어려우실때<br>무료로 등록대행</b>
+					</a>
+					<a href="javascript:menu_link('pay_tax');">
+						<img src="img/main/main_paytax.png" width="112" height="53" alt="-">
+						<strong>계산서&#47;영수증</strong>
+						<span><img src="img/main/mainSection1_arr.png" width="90" height="12" alt="-"></span>
+						<b>첫 발행 신청 이후<br>매달 자동발급</b>
+					</a>
+					<a href="javascript:menu_link('desk_remote')">
+						<img src="img/main/main_customer.png" width="85" height="53" alt="-">
+						<strong>원격지원</strong>
+						<span><img src="img/main/mainSection1_arr.png" width="90" height="12" alt="-"></span>
+						<b>고객사 네트워크에서<br>문제 직접해결</b>
+					</a>
+				</div>
+ 
+				<div class="mainPrice">
+					<a href="javascript:menu_link('pay');">
+						<img src="img/main/main_price.gif" width="1000" height="220" alt="단문10원 장문30원 사진80원 팩스34원">
+					</a>
+				</div>
+
+				<div class="mainSection2">
+					<div class="mainService">
+						<img src="img/main/main_service_tit.png" width="478" height="150" alt="더 편리해진 맞춤형 서비스">
+						<div>
+							<a href="javascript:menu_link('guide_secure_login_page');">
+								<span><img src="img/main/main_service_secure.png" width="158" height="104" alt="-"></span>
+								보안로그인신청
+							</a>
+							<a href="javascript:menu_link('guide_link');">
+								<span><img src="img/main/main_service_url.png" width="158" height="104" alt="-"></span>
+								URL연동신청
+							</a>
+							<a href="javascript:menu_link('guide_refuse_080_page');">
+								<span><img src="img/main/main_service_080.png" width="158" height="104" alt="-"></span>
+								080번호신청
+							</a>
+						</div>
+					</div>
+					<a href="javascript:menu_link('guide_defer');" class="mainDefer">
+						<img src="img/main/main_defer_stit.png" width="286" height="19" alt="먼저 사용하시고, 익월 납부 하세요!">
+						<img src="img/main/main_defer_img.png" width="262" height="159" alt="-">
+						<img src="img/main/main_defer_tit.png" width="179" height="95" alt="기업전용후불제">
+						<span><img src="img/main/main_defer_arr.png" width="177" height="13" alt="바로가기"><span>
+					</a>
+				</div>
+
+				<div class="mainSection3">
+					<div class="mainNotice">
+						<p>
+							<b>공지사항</b>
+							<a href="javascript:menu_link('desk_notice');"><img src="img/main/main_notice_plus.png" width="30" height="30" alt="공지사항 더보기"></a>
+						</p>
+						<ul>
+							<li>
+								<a href="#" class="clear">
+									<img src="img/main/main_notice_icon.png" width="20" height="30" alt="-">
+									공지사항 공지사항 공지사항 공지사항 공지사항 공지사항 공지사항
+								</a>
+							</li>
+							<li>
+								<a href="#">
+									<img src="img/main/main_notice_icon.png" width="20" height="30" alt="-">
+									공지사항 공지사항 공지사항
+								</a>
+							</li>
+							<li>
+								<a href="#">
+									<img src="img/main/main_notice_icon.png" width="20" height="30" alt="-">
+									공지사항 공지사항
+								</a>
+							</li>
+						</ul>
+					</div>
+					<div class="mainCs">
+						<b>문의사항</b>
+						<span>사이트 이용에 어려움이 있으신가요?<br>항상 친절하게 도와드리겠습니다!</span>
+						<p>
+							<a href="javascript:menu_link('guide_msg_vote');" class="mainCs_vote">선거문자 이용안내</a>
+							<a href="javascript:menu_link('guide_msg_ad');" class="mainCs_msg">광고문자 이용안내</a>
+						</p>
+					</div>
+				</div>
+
+				<div class="footerSection">
+					<div>
+						<div class="footer-left">
+							<span>고객센터 대표전화</span>
+							<img src="img/main/main_cs_tel.png" width="366" height="46" alt="고객센터 02-521-3564">
+							<ul>
+								<li>FAX : 02-6919-1457<b></b>MAIL : <a href="mailto:center@mdalin.co.kr">center@mdalin.co.kr</a></li>
+								<li>영업시간 : 평일 09시 ~ 18시 (점심시간 12시 ~ 13시)</li>
+								<li>토요일, 일요일, 공휴일은 휴무입니다.</li>
+							</ul>
+						</div>
+						<div class="footer-right">
+							<ul>
+								<li>와이제이정보 주식회사<b></b>대표 : 김영모</li>
+								<li>사업자등록번호 : 409-86-05661<b></b>통신판매업 : 2020-서울서초-1373</li>
+								<li>주소 : 서울특별시 서초구 반포대로 30길 82, 301호(서초동, 우서빌딩)</li>
+								<li>COPYRIGHT (C) 2009 와이제이정보 주식회사 ALL RIGHTS RESERVED.</li>
+							</ul>
+							<p>
+								<a href="javascript:menu_link('desk_agree');">사이트이용약관</a>
+								<a href="javascript:menu_link('desk_spam');">불법스팸방지안내</a>
+								<a href="javascript:menu_link('desk_privacy');" class="active">개인정보처리방침</a>
+							</p>
+						</div>
+					</div>
+				</div>
+			</div>
+
+<script type="text/javascript">
+AOS.init();
+</script>
+ 
+		</body>
+	</html>

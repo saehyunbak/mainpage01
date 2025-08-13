@@ -1,0 +1,168 @@
+@charset "euc-kr";
+/* css Document */
+
+.mainSection-sh{width:100%; font-family:"NanumSquare", sans-serif; color:#353d6a; margin-bottom:70px;}
+.clear::after{content:""; display:block; clear:both;}
+
+/* login 
+.loginBox{width:1000px; height:75px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; font-family:"NanumGothic", "malgun Gothic", "dotum", sans-serif; font-size:15px; font-weight:600;}
+.loginBox button{ background:#a6835d; border-radius:5px;}
+
+로그인 전
+.login-form{display:flex; align-items:center;}
+.login-form input{width:170px; height:40px; padding-left:10px; border:1px solid #e2e2e2; border-radius:5px; box-sizing:border-box; font-size:15px;}
+.login-form input:nth-child(2){margin:0 5px;}
+.login-before button{width:85px; background:#a6835d; border-radius:5px;}
+.login-form span{display:flex; margin:0 15px 0 20px; position:relative;}
+.login-form span, .login-form > a{height:25px; padding-left:30px; line-height:25px; font-weight:600;}
+.login-form span input[type="checkbox"]{display:none; padding-left:10px;}
+.login-form span label b{width:25px; margin-right:5px; background:url("../img/main/b_checkbox_set.png") no-repeat bottom; text-indent:-99999px; position:absolute; left:0;}
+.login-form span label:hover{cursor:pointer;}
+.login-form span input:checked + label b{background-position:top;}
+.login-form > a{height:25px; background:url("../img/main/b_findinfo.png") no-repeat left bottom; font-family:"NanumGothic", "malgun Gothic", "dotum", sans-serif;}
+.login-form > a b{ transition-duration:0.1s;}
+.login-form > a:hover b{color:#ff6600;}
+.login-form > a:hover{ background-position:left top;}
+.login-before a.main-join{width:160px; height:49px; display:block; border-radius:10px; background:#ff9000; transition-duration:0.3s;}
+.login-before a.main-join:hover{background:#ff6000;}
+
+로그인 후
+.mainLogin{width:100%; height:75px; border-top:1px solid #e2e2e2; border-bottom:1px solid #e2e2e2; box-sizing:border-box;}
+.mainLogin > div{width:1000px; margin:0 auto;}
+
+.login-after{position:relative;}
+.login-after b{color:#ff6600;}
+.login-after p b{font-size:17px;}
+.login-after p button{width:90px; margin-left:7px;}
+.login-after ul{display:flex; gap:0 10px;}
+.login-after ul li{padding-left:20px; background:url("../img/main/main_msgicon.png") no-repeat left;}
+.login-after div.user-msg-sp-att{padding:10px 15px; display:none; position:absolute; top:60px; right:0; z-index:999; line-height:22px; border-radius:5px; background:#ff9233; font-size:14px; font-weight:600; color:#fff;}
+.login-after ul:hover + div{display:block; animation:user-msg-sp-att 0.2s ease-in;}
+@keyframes user-msg-sp-att{
+	0%{opacity:0;}
+	50%{opacity:1;}
+}
+
+
+/* login ======================================================================== */
+.mainLoginBox{width:1000px; height:75px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; font-family:"NanumGothic", "malgun Gothic", "dotum", sans-serif; font-size:15px; font-weight:600;}
+.mainLogin{width:100%; height:75px; border-top:1px solid #e2e2e2; border-bottom:1px solid #e2e2e2; box-sizing:border-box;}
+.mainLogin > div{width:1000px; margin:0 auto;}
+.mainLoginBox button{ background:#a6835d; border-radius:5px;}
+
+/* 로그인 전 */
+.mainLogin-form{display:flex; align-items:center;}
+.mainLogin-form input{width:170px; height:40px; padding-left:10px; border:1px solid #e2e2e2; border-radius:5px; box-sizing:border-box; font-size:15px;}
+.mainLogin-form input:nth-child(2){margin:0 5px;}
+.mainLogin-before button{width:85px; background:#a6835d; border-radius:5px;}
+.mainLogin-form span{display:flex; margin:0 15px 0 20px; position:relative;}
+.mainLogin-form span, .mainLogin-form > a{height:25px; padding-left:30px; line-height:25px; font-weight:600;}
+.mainLogin-form span input[type="checkbox"]{display:none; padding-left:10px;}
+.mainLogin-form span label b{width:25px; margin-right:5px; background:url("../img/main/b_checkbox_set.png") no-repeat bottom; text-indent:-99999px; position:absolute; left:0;}
+.mainLogin-form span label:hover{cursor:pointer;}
+.mainLogin-form span input:checked + label b{background-position:top;}
+.mainLogin-form > a{height:25px; background:url("../img/main/b_findinfo.png") no-repeat left bottom; font-family:"NanumGothic", "malgun Gothic", "dotum", sans-serif;}
+.mainLogin-form > a b{ transition-duration:0.1s;}
+.mainLogin-form > a:hover b{color:#ff6600;}
+.mainLogin-form > a:hover{ background-position:left top;}
+.mainLogin-before a.main-join{width:160px; height:49px; display:block; border-radius:10px; background:#ff9000; transition-duration:0.3s;}
+.mainLogin-before a.main-join:hover{background:#ff6000;}
+
+/* 로그인 후 */
+
+.mainLogin-after{position:relative;}
+.mainLogin-after b{color:#ff6600;}
+.mainLogin-after p b{font-size:17px;}
+.mainLogin-after p button{width:90px; margin-left:7px;}
+.mainLogin-after ul{display:flex; gap:0 10px;}
+.mainLogin-after ul li{padding-left:20px; background:url("../img/main/main_msgicon.png") no-repeat left;}
+.mainLogin-after div.user-msg-sp-att{padding:10px 15px; display:none; position:absolute; top:60px; right:0; z-index:999; line-height:22px; border-radius:5px; background:#ff9233; font-size:14px; font-weight:600; color:#fff;}
+.mainLogin-after ul:hover + div{display:block; animation:user-msg-sp-att 0.2s ease-in;}
+@keyframes user-msg-sp-att{
+	0%{opacity:0;}
+	50%{opacity:1;}
+}
+
+
+/* visual ======================================================================== */
+.visual{margin-bottom:75px; background:url("../img/main/main_visual_bg.png") no-repeat center #fff9ec; min-width:1000px; position:relative;}
+.visual > div{width:1000px; margin:0 auto; display:flex; flex-direction:row; justify-content:space-between;}
+.visual-img{width:550px; height:350px;}
+.visual-img a{position:absolute; top:21px;}
+.visual-text{height:350px; box-sizing:border-box;}
+.visual-text > img{margin:82px 0 63px 0;}
+.visual-text ul{display:flex; justify-content:space-between;}
+.visual-text ul li a{height:20px; display:flex; line-height:20px; font-family:'NanumSquareRound',sans-serif; font-weight:600;}
+.visual-text ul li a img{margin-right:7px;}
+.visual-text ul li a:hover{text-decoration:underline;}
+ 
+
+/* mainSection1 ======================================================================== */
+.mainSection1{width:1000px; margin:0 auto 60px auto; padding:0 27px; display:flex; justify-content:space-between;}
+.mainSection1 a{width:180px; height:200px; padding-top:5px; position:relative; box-sizing:border-box; font-size:17px; line-height:23px; color:#454545;}
+.mainSection1 a img{display:block; position:relative; left:0; transition:all 0.3s;}
+.mainSection1 a:hover > img{left:50%; transform:translatex(-50%);}
+.mainSection1 a span{width:180px; display:block; margin-bottom:15px; background:url("../img/main/mainSection1_line.png"); overflow:hidden;}
+.mainSection1 a span img{ left:-45px;}
+.mainSection1 a:hover span img{left:0;}
+.mainSection1 a strong, .mainSection1 a b{display:inline-block;}
+.mainSection1 a strong{margin:33px 0 8px 5px; font-size:23px; font-weight:800;}
+.mainSection1 a b{top:0px;}
+
+
+
+
+/* mainPrice ======================================================================== */
+.mainPrice{width:1000px; margin:0 auto 70px auto;}
+.mainPrice img{display:block;}
+
+
+/* mainSection2 ======================================================================== */
+.mainSection2{width:1000px; margin:0 auto 40px auto; display:flex;}
+.mainService{margin-right:22px;}
+.mainService div{width:478px; height:150px; display:flex; border:1px solid #e2e2e2; border-radius:20px; box-sizing:border-box;}
+.mainService img{display:block;}
+.mainService div a{text-align:center; font-family:"NanumSquareRound", "malgun Gothic", "dotum", sans-serif; font-size:16px; font-weight:600; color:#444;}
+.mainService a:nth-child(2){border-left:1px solid #e2e2e2; border-right:1px solid #e2e2e2;}
+.mainService a span{height:52px; margin:40px 0 18px 0; display:block; overflow:hidden; transition:all 0.3s;}
+.mainService a:hover span{margin-top:35px;}
+.mainService a:hover span img{position:relative; top:-52px;}
+
+.mainDefer{width:500px; height:300px; border:1px solid #e2e2e2; border-radius:20px; box-sizing:border-box; background:url("../img/main/main_defer_bg.png"); position:relative; overflow:hidden;}
+.mainDefer img{display:block;}
+.mainDefer > img:nth-child(1){margin:38px auto 48px auto;}
+.mainDefer > img:nth-child(2){margin-left:28px;}
+.mainDefer > img:nth-child(3){position:absolute; top:118px; left:278px; transition:all 0.3s;}
+.mainDefer:hover > img:nth-child(3){transform:translateY(-15px);}
+.mainDefer span{width:177px; height:13px; position:absolute; top:210px; left:278px; overflow:hidden;}
+.mainDefer span img{display:none; position:relative; left:-10px;}
+.mainDefer:hover span img{display:block; animation:mainDefer 1s infinite;}
+@keyframes mainDefer{
+	0%{left:-10px;}
+	40%{left:0;}
+	80%{left:-10px;}
+}
+
+
+/* mainSection3 ======================================================================== */
+.mainSection3{width:1000px; margin:0 auto; display:flex; justify-content:space-between;}
+.mainSection3 > div{width:495px; height:240px; padding:37px 39px 0 39px; border:1px solid #e2e2e2; border-radius:20px; box-sizing:border-box; color:#444;}
+.mainSection3 b{display:flex; font-size:30px; font-weight:800;}
+.mainSection3 a{color:#444;}
+
+.mainNotice p{margin-bottom:20px; display:flex;}
+.mainNotice p a{width:30px; height:30px; margin-left:auto; background:#c7b096; border-radius:5px;}
+.mainNotice p a img{transition-duration:0.3s;}
+.mainNotice p a:hover img{transform: rotate(90deg);}
+.mainNotice ul li{line-height:30px;}
+.mainNotice ul li:nth-child(n+2){margin-top:15px;}
+.mainNotice ul li a{padding-left:5px; display:block; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-family:"NanumSquareRound", "malgun Gothic", "dotum", sans-serif; font-size:17px; font-weight:600; transition-duration:0.3s;}
+.mainNotice ul li a:hover{border-radius:5px; background-color:#ffefe4;}
+.mainNotice ul li img{display:block; float:left; margin-right:10px;}
+
+.mainCs span{margin-top:20px; display:block; line-height:27px; font-family:"NanumSquareRound", "malgun Gothic", "dotum", sans-serif; font-weight:600; font-size:20px;}
+.mainCs p{margin-top:17px; display:flex; justify-content:space-between;}
+.mainCs p a{width:205px; height:50px; padding-left:50px; border:1px solid #c5c5c5; border-radius:5px; box-sizing:border-box; line-height:50px; font-family:"NanumSquareRound", "malgun Gothic", "dotum", sans-serif; font-size:18px; font-weight:800}
+.mainCs p a:hover{border-color:#ff3600; font-weight:800; color:#ff3600; transition-duration:0.3s;}
+.mainCs p a.mainCs_msg{background:url("../img/main/main_msg.png");}
+.mainCs p a.mainCs_vote{background:url("../img/main/main_vote.png");}

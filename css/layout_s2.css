@@ -1,0 +1,52 @@
+@charset "euc-kr"; 
+/* css Document */
+
+/* header::sh ======================================================================== */
+.headerSection{margin-bottom:30px;}
+
+.mainMenu{width:1000px; height:110px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; font-family:'NanumSquareRound',sans-serif;}
+.logo a{display:block;}
+.logo h1{width:0; height:0; position:absolute; right:-100000px; overflow:hidden;}
+
+.gnb{display:flex; align-items:center; justify-content:space-between; gap:0 20px;}
+.gnb li{position:relative; transition:all 0.2s ease-in;}
+.gnb li a{display:flex; align-items:center; justify-content:space-between; font-size:22px; font-weight:800;}
+.gnb li:hover a h2{color:#ff3600; transition:all 0.2s ease-in;}
+
+.lnb{padding-top:18px; display:none; z-index:9999; position:absolute; top:20px; left:-37px;}
+.gnb li:nth-child(6) div.lnb{left:-45px;}
+.gnb li:nth-child(8) div.lnb{left:-90px;}
+.gnb li:hover > .lnb{display:block; animation:lnb-move 0.4s ease-in;}
+@keyframes lnb-move{
+	0%{opacity:0;}
+	50%{opacity:1;}
+}
+
+.lnb div{width:150px; padding:20px 10px; background:#fff; box-shadow:0 0 5px 0 #cccccc; border-radius:20px; box-sizing:border-box;}
+.lnb:hover{display:block;}
+.lnb div a{width:100%; height:28px; display:block; text-align:center; line-height:28px; font-size:16px; font-weight:600; transition-duration:0.2s;}
+.lnb div a:nth-child(n+2){margin-top:10px;}
+.lnb div a:hover{border-radius:5px; background:#ffefe4;}
+
+
+/* footer::sh ======================================================================== */
+.footerSection{width:100%; margin-top:70px; padding:43px 0 23px 0; border-top:1px solid #e2e2e2;}
+.footerSection > div{width:1000px; margin:0 auto; display:flex;}
+.footerSection b{width:30px; display:inline-block;}
+.footerSection a:hover{color:#ff3600;}
+
+.footer-left{width:530px;}
+.footer-left span{font-size:25px; font-weight:800;}
+.footer-left img{margin:17px 0 25px 0;}
+.footer-left ul li{font-size:17px; line-height:28px;}
+
+.footer-right{width:470px; padding-top:40px; font-size:15px;}
+.footer-right ul li{line-height:27px;}
+.footer-right p{margin-top:35px; display:flex; justify-content:space-between;}
+.footer-right p a{padding-left:11px;}
+.footer-right p a.active{color:#ff3600;}
+.footer-right p a:before{content:""; width:4px; height:4px; display:inline-block; background:#ff3600; border-radius:2px; position:relative; top:-2px; left:-11px;}
+
+
+/* 레이아웃 관련에 추가 */
+.clear::after{content:""; display:block; clear:both;}
